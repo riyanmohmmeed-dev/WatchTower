@@ -23,7 +23,6 @@ Then:
     python training/evaluate.py    # metrics on test set
     python training/live_test.py   # webcam or sample image
 
-On Mac, if the webcam does not open, give Terminal (or whatever you run from) camera access in System Settings under Privacy and Security. The script will fall back to a sample image and save the result if no camera is available.
 
 Training uses 50 epochs by default. To shorten a run you can set WATCHTOWER_EPOCHS=5 (or any number) before train.py.
 
