@@ -1,0 +1,9 @@
+# WatchTower - Phase 2 training & inference
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+Pillow>=10.0.0
+PyYAML>=6.0
+# Optional: for programmatic dataset download from Roboflow Universe
+roboflow>=1.1.0

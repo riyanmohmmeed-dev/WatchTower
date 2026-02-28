@@ -1,0 +1,17 @@
+# WatchTower
+.env
+venv/
+__pycache__/
+*.pyc
+.Python
+*.pt
+*.onnx
+runs/
+training/dataset_samples.png
+training/live_test_sample_output.jpg
+dataset/train/
+dataset/valid/
+dataset/test/
+dataset/*.yaml
+!dataset/README.md
+*.zip
